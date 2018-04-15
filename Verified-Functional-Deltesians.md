@@ -3,7 +3,7 @@ Verified Functioning Deltesians
   A machine is declared functional one it can receive a GCODE file and extrude plastic which adheres to the bed in a way consistent with the GCODE file. Correct calibration is not required.
 
 
-**No.  - Owner          - Date       - Photo **
+**No.  - Owner          - Date       - Photo**
 
 #001 - bornity        - 2017.0901
 
